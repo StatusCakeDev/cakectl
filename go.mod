@@ -3,7 +3,7 @@ module github.com/StatusCakeDev/cakectl
 go 1.27
 
 require (
-	github.com/StatusCakeDev/statuscake-go v1.3.0
+	github.com/StatusCakeDev/statuscake-go v1.3.1
 	github.com/goccy/go-yaml v1.19.2
 	github.com/google/go-cmp v0.7.0
 	github.com/spf13/cobra v1.10.2
